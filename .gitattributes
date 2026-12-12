@@ -1,0 +1,2 @@
+# Keep files byte-for-byte, so every checkout builds the same site
+* -text

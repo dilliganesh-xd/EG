@@ -1,0 +1,1242 @@
+{
+ "factory-exterior-gummidipoondi": {
+  "w": 1536,
+  "h": 1024,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1536
+  ],
+  "alt": "Empire Design & Techno Fab factory at Getnamalli, Gummidipoondi, near Chennai",
+  "group": "factory"
+ },
+ "production-shed-overview": {
+  "w": 2000,
+  "h": 1335,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1600
+  ],
+  "alt": "Production shed at the Empire Gratings factory",
+  "group": "factory"
+ },
+ "production-bay-overhead-crane": {
+  "w": 1535,
+  "h": 1024,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1535
+  ],
+  "alt": "Fabrication bay with overhead crane and hydraulic press",
+  "group": "factory"
+ },
+ "cnc-plasma-cutting-bay": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "CNC plasma cutting bay inside the Empire Gratings shed",
+  "group": "factory"
+ },
+ "fabrication-bay": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Steel fabrication bay at the Gummidipoondi plant",
+  "group": "factory"
+ },
+ "shop-floor-press-brake": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Shop floor with press brake and steel plate stock",
+  "group": "factory"
+ },
+ "press-brake-grating-stock": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Press brake and grating panels on the shop floor",
+  "group": "factory"
+ },
+ "workshop-bay": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Workshop bay with press brake and steel sections",
+  "group": "factory"
+ },
+ "production-shed-exterior": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Production shed exterior at the Empire factory",
+  "group": "factory"
+ },
+ "raw-material-store": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Covered raw-material store",
+  "group": "factory"
+ },
+ "factory-office": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Factory office block inside the production shed",
+  "group": "factory"
+ },
+ "factory-office-2": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Two-storey office inside the Empire Gratings shed",
+  "group": "factory"
+ },
+ "open-yard": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Open yard at the Gummidipoondi site",
+  "group": "factory"
+ },
+ "cnc-plasma-cutting-machine": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "CNC plasma and oxy-fuel cutting machine",
+  "group": "machinery"
+ },
+ "cnc-plasma-cutting-in-action": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "CNC plasma cutting steel plate",
+  "group": "machinery"
+ },
+ "press-brake-machine": {
+  "w": 820,
+  "h": 1228,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Hydraulic press brake for sheet metal bending",
+  "group": "machinery"
+ },
+ "plate-rolling-machine": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Plate rolling machine",
+  "group": "machinery"
+ },
+ "plate-rolling-machine-2": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Three-roll plate bending machine",
+  "group": "machinery"
+ },
+ "hydraulic-ironworker": {
+  "w": 820,
+  "h": 1228,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Hydraulic ironworker for punching and shearing",
+  "group": "machinery"
+ },
+ "radial-drilling-machine": {
+  "w": 820,
+  "h": 1228,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Radial drilling machine",
+  "group": "machinery"
+ },
+ "power-press-operation": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Power press operation at the Empire factory",
+  "group": "machinery"
+ },
+ "power-press": {
+  "w": 820,
+  "h": 1228,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Mechanical power press",
+  "group": "machinery"
+ },
+ "hydraulic-power-press": {
+  "w": 820,
+  "h": 1228,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Hydraulic power press",
+  "group": "machinery"
+ },
+ "bar-processing-machine": {
+  "w": 820,
+  "h": 1228,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Bar processing machine",
+  "group": "machinery"
+ },
+ "air-compressor-plant": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Compressed air plant",
+  "group": "machinery"
+ },
+ "sand-blasting-equipment": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Sand and copper-slag blasting equipment",
+  "group": "machinery"
+ },
+ "portable-air-compressor": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Portable air compressor",
+  "group": "machinery"
+ },
+ "dispatch-truck": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Company truck for dispatch",
+  "group": "dispatch"
+ },
+ "mobile-crane": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Mobile crane for material handling",
+  "group": "dispatch"
+ },
+ "loading-crane-truck": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Loading gratings for dispatch with a mobile crane",
+  "group": "dispatch"
+ },
+ "grating-panels-stack": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Stack of electroforged steel grating panels",
+  "group": "products"
+ },
+ "cut-out-grating-panel": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Grating panel with cut-out made to drawing",
+  "group": "products"
+ },
+ "electroforged-grating-panels": {
+  "w": 1218,
+  "h": 813,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1218
+  ],
+  "alt": "Electroforged steel grating panels",
+  "group": "products"
+ },
+ "painted-gratings-dispatch": {
+  "w": 1212,
+  "h": 547,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1212
+  ],
+  "alt": "Painted steel gratings stacked for dispatch",
+  "group": "products"
+ },
+ "platform-grating-handrail": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   400,
+   600,
+   900
+  ],
+  "alt": "Platform grating with handrail",
+  "group": "products"
+ },
+ "painted-grating-yard": {
+  "w": 1200,
+  "h": 675,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Painted steel gratings in the stock yard",
+  "group": "products"
+ },
+ "galvanized-grating-panels": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   400,
+   600,
+   900
+  ],
+  "alt": "Hot-dip galvanized steel grating panels",
+  "group": "products"
+ },
+ "grating-walkway-handrail": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   400,
+   600,
+   900
+  ],
+  "alt": "Grating walkway with handrail",
+  "group": "products"
+ },
+ "galvanized-stair-tower": {
+  "w": 820,
+  "h": 1403,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Galvanized staircase tower with grating stair treads",
+  "group": "products"
+ },
+ "galvanized-stair-tower-2": {
+  "w": 820,
+  "h": 1467,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Galvanized access stair tower fabricated by Empire",
+  "group": "products"
+ },
+ "galvanized-grating-clamp": {
+  "w": 820,
+  "h": 820,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Galvanized grating clamp fixing grating bars",
+  "group": "products"
+ },
+ "grating-stair-installed": {
+  "w": 820,
+  "h": 1322,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Grating stair treads installed on a staircase",
+  "group": "products"
+ },
+ "electroforged-grating-stack": {
+  "w": 820,
+  "h": 615,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Galvanized electroforged steel gratings stacked",
+  "group": "products"
+ },
+ "electroforged-grating-closeup": {
+  "w": 648,
+  "h": 494,
+  "sizes": [
+   400,
+   600,
+   648
+  ],
+  "alt": "Close-up of electroforged grating with twisted cross bars",
+  "group": "products"
+ },
+ "electroforged-grating-surface": {
+  "w": 820,
+  "h": 455,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Electroforged grating surface",
+  "group": "products"
+ },
+ "serrated-grating-closeup": {
+  "w": 800,
+  "h": 600,
+  "sizes": [
+   400,
+   600,
+   800
+  ],
+  "alt": "Serrated steel grating bearing bars",
+  "group": "products"
+ },
+ "stair-tread-galvanized": {
+  "w": 900,
+  "h": 778,
+  "sizes": [
+   400,
+   600,
+   900
+  ],
+  "alt": "Galvanized grating stair tread with end plates and nosing",
+  "group": "products"
+ },
+ "stair-tread-galvanized-2": {
+  "w": 820,
+  "h": 657,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Grating stair tread with anti-slip nosing",
+  "group": "products"
+ },
+ "stair-tread-galvanized-3": {
+  "w": 640,
+  "h": 480,
+  "sizes": [
+   400,
+   600,
+   640
+  ],
+  "alt": "Grating stair tread with pre-punched end plates",
+  "group": "products"
+ },
+ "stair-treads-stack": {
+  "w": 820,
+  "h": 1223,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Stack of grating stair treads",
+  "group": "products"
+ },
+ "grating-clamp-saddle": {
+  "w": 360,
+  "h": 360,
+  "sizes": [
+   360
+  ],
+  "alt": "Saddle type grating clamp",
+  "group": "products"
+ },
+ "grating-clamp-installed": {
+  "w": 358,
+  "h": 358,
+  "sizes": [
+   358
+  ],
+  "alt": "Grating clamp fitted between bearing bars",
+  "group": "products"
+ },
+ "handrail-walkway-curved": {
+  "w": 820,
+  "h": 546,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Industrial pipe handrail along a walkway",
+  "group": "products"
+ },
+ "handrail-platform-yellow": {
+  "w": 688,
+  "h": 384,
+  "sizes": [
+   400,
+   600,
+   688
+  ],
+  "alt": "Platform with stairs and yellow safety handrails",
+  "group": "products"
+ },
+ "handrail-walkway-yellow": {
+  "w": 787,
+  "h": 787,
+  "sizes": [
+   400,
+   600,
+   787
+  ],
+  "alt": "Grating walkway with yellow handrails on a roof",
+  "group": "products"
+ },
+ "manual-welded-grating": {
+  "w": 1496,
+  "h": 997,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1496
+  ],
+  "alt": "Manual welded steel grating panel",
+  "group": "products"
+ },
+ "manual-welded-grating-stack": {
+  "w": 891,
+  "h": 632,
+  "sizes": [
+   400,
+   600,
+   891
+  ],
+  "alt": "Stack of manual welded gratings",
+  "group": "products"
+ },
+ "manual-welded-grating-cutout": {
+  "w": 1152,
+  "h": 648,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1152
+  ],
+  "alt": "Manual welded grating with notched corner",
+  "group": "products"
+ },
+ "press-locked-grating-render": {
+  "w": 820,
+  "h": 546,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Representative render of slotted press-locked grating bars",
+  "group": "products"
+ },
+ "cutout-grating-valve": {
+  "w": 820,
+  "h": 504,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Grating with cut-outs around pipes on a platform",
+  "group": "products"
+ },
+ "cutout-grating-column": {
+  "w": 820,
+  "h": 616,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Grating cut-out around a column with handrail",
+  "group": "products"
+ },
+ "cutout-grating-panel": {
+  "w": 820,
+  "h": 461,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Grating panel with notched cut-out",
+  "group": "products"
+ },
+ "drain-grating-channel": {
+  "w": 1000,
+  "h": 600,
+  "sizes": [
+   400,
+   600,
+   1000
+  ],
+  "alt": "Drain channel grating in a paved area",
+  "group": "products"
+ },
+ "trench-grating-covers": {
+  "w": 904,
+  "h": 300,
+  "sizes": [
+   400,
+   600,
+   904
+  ],
+  "alt": "Trench cover gratings over a drain channel",
+  "group": "products"
+ },
+ "drain-grating-galvanized": {
+  "w": 1000,
+  "h": 563,
+  "sizes": [
+   400,
+   600,
+   1000
+  ],
+  "alt": "Galvanized drain grating covers",
+  "group": "products"
+ },
+ "banner-electroforged": {
+  "w": 1920,
+  "h": 800,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1600
+  ],
+  "alt": "Electroforged steel gratings",
+  "group": "banner"
+ },
+ "banner-drainage": {
+  "w": 1920,
+  "h": 800,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1600
+  ],
+  "alt": "Drainage gratings",
+  "group": "banner"
+ },
+ "banner-handrails": {
+  "w": 1920,
+  "h": 800,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1600
+  ],
+  "alt": "Industrial handrails",
+  "group": "banner"
+ },
+ "banner-manual-welded": {
+  "w": 1920,
+  "h": 800,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1600
+  ],
+  "alt": "Manual welded gratings",
+  "group": "banner"
+ },
+ "banner-fabrication": {
+  "w": 1920,
+  "h": 800,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1600
+  ],
+  "alt": "Fabrication services",
+  "group": "banner"
+ },
+ "project-tata-projects": {
+  "w": 800,
+  "h": 536,
+  "sizes": [
+   400,
+   600,
+   800
+  ],
+  "alt": "Tata Projects industrial site",
+  "group": "project"
+ },
+ "project-ntpc-vallur": {
+  "w": 800,
+  "h": 536,
+  "sizes": [
+   400,
+   600,
+   800
+  ],
+  "alt": "NTPC Vallur power station",
+  "group": "project"
+ },
+ "project-indian-oil": {
+  "w": 800,
+  "h": 536,
+  "sizes": [
+   400,
+   600,
+   800
+  ],
+  "alt": "Indian Oil Corporation storage terminal",
+  "group": "project"
+ },
+ "project-seftech-india": {
+  "w": 800,
+  "h": 536,
+  "sizes": [
+   400,
+   600,
+   800
+  ],
+  "alt": "Seftech India process plant",
+  "group": "project"
+ },
+ "project-daniel-india": {
+  "w": 800,
+  "h": 536,
+  "sizes": [
+   400,
+   600,
+   800
+  ],
+  "alt": "Danieli India facility",
+  "group": "project"
+ },
+ "gen-electroforged-studio": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Galvanized electroforged steel bar grating panel",
+  "group": "products"
+ },
+ "gen-serrated-closeup": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Close-up of serrated steel grating bearing bars and twisted cross bars",
+  "group": "products"
+ },
+ "gen-galvanized-stack": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Stack of hot-dip galvanized steel gratings on a pallet",
+  "group": "products"
+ },
+ "gen-manual-welded": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Square-mesh manual welded steel grating panel",
+  "group": "products"
+ },
+ "gen-ss-grating": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Stainless steel bar grating panel",
+  "group": "products"
+ },
+ "gen-trench-cover": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Galvanized trench cover grating over a concrete trench",
+  "group": "products"
+ },
+ "gen-drain-channel": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Drainage channel grating in a paved area",
+  "group": "products"
+ },
+ "gen-catwalk": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Grating catwalk with yellow handrails in a process plant",
+  "group": "products"
+ },
+ "gen-stair-tread": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Galvanized grating stair tread with nosing and end plates",
+  "group": "products"
+ },
+ "gen-grating-clamp": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Galvanized grating clamp fixing grating to a steel beam",
+  "group": "products"
+ },
+ "gen-press-locked": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Galvanized press-locked steel grating panel",
+  "group": "products"
+ },
+ "gen-heavy-duty": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Heavy-duty galvanized steel grating with deep bearing bars",
+  "group": "products"
+ },
+ "gen-cutout-platform": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Grating platform with cut-outs fitted around pipes and valves",
+  "group": "products"
+ },
+ "gen-ind-oil-gas": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Refinery process unit with galvanized grating walkways and handrails",
+  "group": "industry"
+ },
+ "gen-ind-power": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Power plant boiler house with grating platforms and stairways",
+  "group": "industry"
+ },
+ "gen-ind-petrochemical": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Petrochemical pipe rack with a grating maintenance walkway",
+  "group": "industry"
+ },
+ "gen-ind-infrastructure": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Bridge deck drainage gratings and inspection walkway",
+  "group": "industry"
+ },
+ "gen-ind-metro": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Metro station platform with drainage gratings and service walkway",
+  "group": "industry"
+ },
+ "gen-ind-railways": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Railway maintenance depot with grating inspection walkways",
+  "group": "industry"
+ },
+ "gen-ind-construction": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Building under construction with a steel staircase using grating treads",
+  "group": "industry"
+ },
+ "gen-ms-sections": {
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1600
+  ],
+  "alt": "Mild steel sections: I-beam, channel, angle, square tube, pipe, round bar, square bar and flat",
+  "group": "products"
+ },
+ "gen-gi-sections": {
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1600
+  ],
+  "alt": "Galvanized (GI) steel sections: I-beam, channel, angle, square tube, pipe, round bar, square bar and flat",
+  "group": "products"
+ },
+ "gen-cnc-plasma": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "CNC plasma cutting machine cutting a steel plate",
+  "group": "products"
+ },
+ "gen-fab-shop": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Structural steel fabrication shop with fabricated beams and frames",
+  "group": "products"
+ },
+ "gen-ind-water": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Water treatment plant with galvanized grating walkways over clarifier tanks",
+  "group": "industry"
+ },
+ "gen-ind-pharma": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Pharmaceutical plant with stainless steel grating platforms",
+  "group": "industry"
+ },
+ "gen-ind-food": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Food processing plant with stainless steel grating platforms and stairs",
+  "group": "industry"
+ },
+ "gen-ind-marine": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Port jetty with galvanized grating walkways and stairs",
+  "group": "industry"
+ },
+ "gen-ind-cement": {
+  "w": 1264,
+  "h": 848,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1264
+  ],
+  "alt": "Cement plant preheater tower with grating platforms and stairs",
+  "group": "industry"
+ },
+ "gen-ms-stock": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Mild steel sections in stock: I-beams, channels, angles, tubes, pipes and bars",
+  "group": "products"
+ },
+ "gen-gi-stock": {
+  "w": 1200,
+  "h": 896,
+  "sizes": [
+   400,
+   600,
+   1000,
+   1200
+  ],
+  "alt": "Galvanized (GI) steel sections in stock: pipes, square tubes, angles, channels and bars",
+  "group": "products"
+ },
+ "grating-terminology-diagram": {
+  "w": 820,
+  "h": 446,
+  "sizes": [
+   400,
+   600,
+   820
+  ],
+  "alt": "Steel grating terminology: span, width, bearing bars, cross bars and spacing",
+  "group": "diagram"
+ }
+}

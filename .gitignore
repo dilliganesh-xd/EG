@@ -1,0 +1,27 @@
+# Build output (regenerate with: node build.mjs)
+/dist/
+/deploy/
+
+# Raw assets - kept locally; only what the build and logo tools need is tracked
+/_source/*
+!/_source/logo-dark-original.png
+!/_source/logo-white-original.png
+!/_source/eg-logo-orange/
+!/_source/video/
+/_source/video/*
+!/_source/video/hero-1280.mp4
+!/_source/video/hero-640.mp4
+!/_source/video/hero-poster.jpg
+
+# Internal client notes - never publish
+/docs/*
+!/docs/DESIGN_SYSTEM.md
+
+# Local / secrets / system
+/.claude/
+.env*
+node_modules/
+__pycache__/
+desktop.ini
+Thumbs.db
+.DS_Store
