@@ -1,41 +1,58 @@
-"""Recolour the orange "GRATINGS" line of the header wordmark (eg-logo-{dark,light}-{60,120}.webp) to the brand orange.
-Keep TARGET in step with --accent-color in src/assets/css/empire.css. Originals are kept in _source/eg-logo-orange/ and this
-script always reads from there, so it can be re-run with a different colour.
-Run: python tools/recolor-wordmark.py   (requires Pillow)
+"""Build the header wordmark (eg-logo-{dark,light}-{60,120}.webp): emblem + EMPIRE come from the original artwork,
+the orange "GRATINGS" line is redrawn larger and heavier so it stays readable at header size (about 50px tall).
+Originals are kept in _source/eg-logo-orange/ and this script always reads from there, so it can be re-run.
+Run: python tools/recolor-wordmark.py   (requires Pillow and the Windows font Times New Roman Bold)
 """
-import colorsys
 import os
-import shutil
 
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = os.path.join(ROOT, 'src', 'assets', 'img')
 ORIG = os.path.join(ROOT, '_source', 'eg-logo-orange')
+FONT = os.path.join(os.environ.get('WINDIR', r'C:\Windows'), 'Fonts', 'timesbd.ttf')
 
-# dark variant sits on the white header -> deeper amber; light variant sits on the dark hero -> brand amber
-TARGET = {'dark': (0xE5, 0x69, 0x00), 'light': (0xFB, 0x7E, 0x14)}
+# dark variant sits on the white header -> deeper orange; light variant sits on the dark hero -> brighter orange
+TARGET = {'dark': (0xD6, 0x5A, 0x00), 'light': (0xFF, 0x8F, 0x2B)}
 
-os.makedirs(ORIG, exist_ok=True)
-for tone in TARGET:
-    for size in (60, 120):
+# geometry in pixels of the 483x120 artwork
+SPLIT_X, SPLIT_Y = 132, 82      # text block starts right of SPLIT_X; EMPIRE is above SPLIT_Y, GRATINGS below
+EMPIRE_UP = 14                  # move EMPIRE up to make room
+LEFT, RIGHT = 137, 482          # GRATINGS spans the width of EMPIRE
+TOP, CAP = 74, 39               # top and cap height of the GRATINGS letters (was 27)
+STROKE = 0.5                    # extra weight on every edge
+SS = 8                          # supersampling
+
+
+def gratings_mask(size):
+    font = ImageFont.truetype(FONT, 100 * SS)
+    box = font.getbbox('I')
+    font = ImageFont.truetype(FONT, round(100 * SS * CAP * SS / (box[3] - box[1])))
+    stroke = round(STROKE * SS)
+    glyphs = [font.getbbox(c, stroke_width=stroke) for c in 'GRATINGS']
+    gap = ((RIGHT - LEFT) * SS - sum(b[2] - b[0] for b in glyphs)) / 7
+    cap_top = font.getbbox('I')[1]
+    mask = Image.new('L', (size[0] * SS, size[1] * SS), 0)
+    draw = ImageDraw.Draw(mask)
+    x = LEFT * SS
+    for c, b in zip('GRATINGS', glyphs):
+        draw.text((round(x - b[0]), TOP * SS - cap_top), c, font=font, fill=255, stroke_width=stroke)
+        x += b[2] - b[0] + gap
+    print('letter gap %.1fpx' % (gap / SS))
+    return mask.resize(size, Image.LANCZOS)
+
+
+for tone, colour in TARGET.items():
+    src = Image.open(os.path.join(ORIG, f'eg-logo-{tone}-120.webp')).convert('RGBA')
+    w, h = src.size
+    out = src.copy()
+    out.paste((0, 0, 0, 0), (SPLIT_X, 0, w, h))
+    out.paste(src.crop((SPLIT_X, EMPIRE_UP, w, SPLIT_Y)), (SPLIT_X, 0))
+    line = Image.new('RGBA', src.size, colour + (0,))
+    line.putalpha(gratings_mask(src.size))
+    out = Image.alpha_composite(out, line)
+    for size in (120, 60):
         name = f'eg-logo-{tone}-{size}.webp'
-        src = os.path.join(ORIG, name)
-        if not os.path.exists(src):
-            shutil.copy2(os.path.join(IMG, name), src)
-        im = Image.open(src).convert('RGBA')
-        tr, tg, tb = TARGET[tone]
-        th, tl, ts = colorsys.rgb_to_hls(tr / 255, tg / 255, tb / 255)
-        px = []
-        for r, g, b, a in im.getdata():
-            h, l, s = colorsys.rgb_to_hls(r / 255, g / 255, b / 255)
-            if a and s > 0.25 and (h < 0.12 or h > 0.96):
-                # keep the pixel's relative lightness (anti-aliasing against white/transparent), swap hue + saturation
-                nl = min(1.0, tl * (l / 0.54))
-                nr, ng, nb = colorsys.hls_to_rgb(th, nl, ts)
-                px.append((round(nr * 255), round(ng * 255), round(nb * 255), a))
-            else:
-                px.append((r, g, b, a))
-        im.putdata(px)
-        im.save(os.path.join(IMG, name), 'WEBP', quality=90, alpha_quality=95, method=6)
-        print('recoloured', name)
+        im = out if size == 120 else out.resize((242, 60), Image.LANCZOS)
+        im.save(os.path.join(IMG, name), 'WEBP', quality=92, alpha_quality=100, method=6)
+        print('built', name, im.size)

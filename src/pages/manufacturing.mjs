@@ -171,7 +171,7 @@ ${subNav('/manufacturing/galvanizing/')}
     <div class="galv-works-box wow fadeInUp">
       <div>
         ${sectionTitle({ sub: 'Galvanizing Works', title: 'All types of steel products galvanized here', id: 'galv-works-title', text: 'Besides our own gratings, we hot-dip galvanize steel products and fabrications for customers — send the item list, sizes and weight for a quotation.' })}
-        <div class="product-cta-inline">${btnQuote('Get A Galvanizing Quote', 'galvanizing_works', '', '/request-a-quote/?product=galvanizing-works')}<a class="btn-default btn-highlighted btn-ghost-dark" href="/products/galvanizing-works/">Galvanizing works</a></div>
+        <div class="product-cta-inline">${btnQuote('Get A Galvanizing Quote', 'galvanizing_works', '', '/request-a-quote/?product=galvanizing-works')}<a class="btn-default btn-ghost-dark" href="/products/galvanizing-works/">Galvanizing works</a></div>
       </div>
       <ul class="section-grid section-grid--gi">${giSections.map(([, name, prof]) => `<li>${profileIcon(prof)}<span>${esc(name)}</span></li>`).join('')}<li>${fa('fa-solid fa-border-all')}<span>Gratings &amp; fabrications</span></li></ul>
     </div>

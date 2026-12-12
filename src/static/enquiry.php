@@ -3,7 +3,8 @@
  * Empire Gratings — website enquiry handler.
  * Receives all site forms (quote, RFQ, contact, call-back, documents),
  * emails them to the sales inbox with any attached drawings, and returns JSON.
- * Works on standard PHP hosting with mail() enabled (like the current site's enquiry.php).
+ * Sends through SMTP using eg-mail-config.php, which lives ONE FOLDER ABOVE public_html (never inside it,
+ * never in Git) — see docs/EMAIL_SETUP.md. Without that file, or if SMTP fails, it falls back to PHP mail().
  * TEST ON THE LIVE HOST before launch.
  */
 
@@ -14,6 +15,19 @@ $FROM      = 'website@empiregratings.com';       // must be an address on this d
 $FROM_NAME = 'Empire Gratings Website';
 $MAX_BYTES = 10 * 1024 * 1024;                   // total attachment limit
 $ALLOWED   = ['pdf', 'dwg', 'dxf', 'jpg', 'jpeg', 'png', 'xls', 'xlsx', 'doc', 'docx'];
+
+// SMTP login etc. — kept outside the web root so it can never be downloaded
+$SMTP = null;
+$configFile = dirname(__DIR__) . '/eg-mail-config.php';
+if (is_file($configFile)) {
+    $cfg = include $configFile;
+    if (is_array($cfg)) {
+        if (!empty($cfg['to'])) $TO = $cfg['to'];
+        if (isset($cfg['cc'])) $CC = $cfg['cc'];
+        if (!empty($cfg['from'])) $FROM = $cfg['from'];
+        if (!empty($cfg['host']) && !empty($cfg['username']) && !empty($cfg['password'])) $SMTP = $cfg;
+    }
+}
 
 date_default_timezone_set('Asia/Kolkata');
 ini_set('display_errors', '0');
@@ -143,9 +157,9 @@ $headers = [
     'Content-Type: multipart/mixed; boundary="' . $boundary . '"',
 ];
 if ($CC) $headers[] = 'Cc: ' . $CC;
-if ($email !== '') $headers[] = 'Reply-To: "' . str_replace(['"', '<', '>', '\\'], '', $oneLine($data['Name'] ?? '')) . '" <' . $email . '>';
+if ($email !== '') $headers[] = 'Reply-To: =?UTF-8?B?' . base64_encode(mb_strcut($oneLine($data['Name'] ?? '') ?: $email, 0, 45, 'UTF-8')) . '?= <' . $email . '>';
 
-$body  = "--$boundary\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\n\r\n" . $text . "\r\n";
+$body  = "--$boundary\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($text)) . "\r\n";
 foreach ($attachments as $a) {
     $body .= "--$boundary\r\nContent-Type: application/octet-stream; name=\"{$a['name']}\"\r\n"
            . "Content-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename=\"{$a['name']}\"\r\n\r\n"
@@ -153,6 +167,82 @@ foreach ($attachments as $a) {
 }
 $body .= "--$boundary--";
 
-$encodedSubject = '=?UTF-8?B?' . base64_encode($subject) . '?=';
-$sent = @mail($TO, $encodedSubject, $body, implode("\r\n", $headers), '-f' . $FROM);
+$encodedSubject = mb_encode_mimeheader($subject, 'UTF-8', 'B', "\r\n", 9);
+
+// ---- Send ----
+/**
+ * Minimal SMTP client: SSL (port 465) or STARTTLS (port 587), AUTH LOGIN, certificate always verified.
+ * Throws RuntimeException on any failure. Messages never contain the login details.
+ */
+function smtpSend(array $cfg, $from, array $recipients, $message) {
+    $host = $cfg['host'];
+    $secure = strtolower($cfg['secure'] ?? 'ssl');
+    if (!in_array($secure, ['ssl', 'tls'], true)) throw new RuntimeException("'secure' must be 'ssl' or 'tls'");
+    $port = (int)($cfg['port'] ?? ($secure === 'ssl' ? 465 : 587));
+    $ctx = stream_context_create(['ssl' => ['verify_peer' => true, 'verify_peer_name' => true, 'peer_name' => $host]]);
+    $fp = @stream_socket_client(($secure === 'ssl' ? 'ssl' : 'tcp') . "://$host:$port", $errno, $errstr, 15, STREAM_CLIENT_CONNECT, $ctx);
+    if (!$fp) throw new RuntimeException("cannot connect to $host:$port ($errstr)");
+    stream_set_timeout($fp, 30);
+
+    $write = function ($data) use ($fp) {
+        for ($done = 0, $len = strlen($data); $done < $len; $done += $n) {
+            $n = @fwrite($fp, substr($data, $done, 65536));
+            if (!$n) throw new RuntimeException('connection lost while sending');
+        }
+    };
+    // $step is a safe label for the log: the command itself may contain the password
+    $cmd = function ($line, $expect, $step) use ($fp, $write) {
+        if ($line !== null) $write($line . "\r\n");
+        $reply = '';
+        do {
+            $row = fgets($fp, 1024);
+            if ($row === false) throw new RuntimeException("no reply from server at $step");
+            $reply .= $row;
+        } while (isset($row[3]) && $row[3] === '-');
+        if (!in_array((int)substr($row, 0, 3), $expect, true)) throw new RuntimeException("$step refused: " . trim(substr($reply, 0, 300)));
+        return $reply;
+    };
+
+    try {
+        $helo = 'EHLO ' . substr(strrchr($from, '@'), 1);
+        $cmd(null, [220], 'greeting');
+        $cmd($helo, [250], 'EHLO');
+        if ($secure === 'tls') {
+            $cmd('STARTTLS', [220], 'STARTTLS');
+            if (!@stream_socket_enable_crypto($fp, true, STREAM_CRYPTO_METHOD_TLSv1_2_CLIENT | STREAM_CRYPTO_METHOD_TLSv1_3_CLIENT)) throw new RuntimeException('TLS could not be started');
+            $cmd($helo, [250], 'EHLO');
+        }
+        $cmd('AUTH LOGIN', [334], 'AUTH');
+        $cmd(base64_encode($cfg['username']), [334], 'username');
+        $cmd(base64_encode($cfg['password']), [235], 'login');
+        $cmd("MAIL FROM:<$from>", [250], 'MAIL FROM');
+        foreach ($recipients as $r) $cmd("RCPT TO:<$r>", [250, 251], "RCPT TO $r");
+        $cmd('DATA', [354], 'DATA');
+        $message = preg_replace('/\r\n|\r|\n/', "\r\n", $message);
+        $write(preg_replace('/^\./m', '..', $message) . "\r\n");
+        $cmd('.', [250], 'message');
+        @fwrite($fp, "QUIT\r\n");
+    } finally {
+        fclose($fp);
+    }
+}
+
+$sent = false;
+if ($SMTP) {
+    try {
+        $recipients = array_values(array_unique(array_filter(array_map('trim', explode(',', $TO . ',' . $CC)))));
+        $smtpHeaders = array_merge([
+            'Date: ' . date('r'),
+            'Message-ID: <' . bin2hex(random_bytes(16)) . strrchr($FROM, '@') . '>',
+            'To: ' . $TO,
+            'Subject: ' . $encodedSubject,
+        ], $headers);
+        smtpSend($SMTP, $FROM, $recipients, implode("\r\n", $smtpHeaders) . "\r\n\r\n" . $body);
+        $sent = true;
+    } catch (Throwable $e) {
+        error_log('Empire enquiry: SMTP failed, trying PHP mail() instead - ' . $e->getMessage());
+    }
+}
+if (!$sent) $sent = @mail($TO, $encodedSubject, $body, implode("\r\n", $headers), '-f' . $FROM);
+if (!$sent) error_log('Empire enquiry: could not be sent by SMTP or mail()');
 respond((bool)$sent, $sent ? '' : 'Mail could not be sent.');

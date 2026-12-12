@@ -63,8 +63,8 @@ export const site = {
   enquiryHours: 'WhatsApp & email enquiries 24 × 7',
   responseTime: '', // e.g. 'within one working day' — only if sales can keep it
   mapQuery: 'Empire Design and Techno Fab Pvt Ltd, Getnamalli, Gummidipoondi 601201',
-  mapEmbedUrl: 'https://maps.google.com/maps?q=Getnamalli%2C%20Sirupuzhalpettai%2C%20Gummidipoondi%20601201&t=&z=13&ie=UTF8&iwloc=&output=embed',
-  mapUrl: 'https://www.google.com/maps/search/?api=1&query=Getnamalli%2C+Sirupuzhalpettai%2C+Gummidipoondi+601201',
+  mapEmbedUrl: 'https://maps.google.com/maps?q=Empire%20Gratings%2C%20Getnamalli%2C%20Gummidipoondi&t=&z=14&ie=UTF8&iwloc=&output=embed',
+  mapUrl: 'https://www.google.com/maps?cid=11081097951615546698', // the "Empire Gratings" listing on Google Maps
   gbpUrl: '', // [CONTENT REQUIRED] Google Business Profile link
   gstin: '33AAFCE6344M1ZG',
   cin: 'U74999TN2019PTC131537',

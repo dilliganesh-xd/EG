@@ -10,7 +10,8 @@ Both are bundled into one file, `/assets/css/site.css`, at build time.
 |---|---|---|
 | `--primary-color` | `#172A46` navy | Headings, dark sections, footer, menus |
 | `--brand-navy` | `#002B4E` | Logo navy — app icons, machinery cards |
-| `--accent-color` | `#FB7E14` orange | Buttons, icon circles, highlights — warm orange, complementary to the navy. Always navy text on it (5.6:1), never white |
+| `--accent-color` | `#FB7E14` orange | Icon circles, highlights — warm orange, complementary to the navy. Always navy text on it (5.6:1), never white |
+| `--cta` | `#CA5000` | Orange button fill with white text (4.5:1). Button labels are Clash Grotesk 17px, weight 500 |
 | `--accent-hover` | `#FFA04D` | Hover fill, focus ring on dark sections |
 | `--accent-ink` | `#963F00` deep amber | Accent text and small icons on light backgrounds (7.0:1 on white) |
 | `--focus` | `#C25200` | Keyboard focus ring on light backgrounds |

@@ -207,7 +207,7 @@ function header(active, solid = false) {
 <header class="site-header${solid ? ' is-solid' : ''}" data-site-header>
   <div class="site-topbar">
     <div class="container">
-      <p class="site-topbar-note">${fa('fa-solid fa-certificate')} ${esc(site.certificationText)}<span class="sep" aria-hidden="true"></span>Since ${site.since}<span class="tb-wide"><span class="sep" aria-hidden="true"></span>Factory: Gummidipoondi, Chennai</span></p>
+      <p class="site-topbar-note">${fa('fa-solid fa-certificate')} ${esc(site.certificationText)}<span class="sep" aria-hidden="true"></span>Since ${site.since}<span class="tb-wide"><span class="sep" aria-hidden="true"></span><a class="site-topbar-map" href="${site.mapUrl}" target="_blank" rel="noopener" data-track="map_click" data-track-label="topbar" aria-label="Factory: Gummidipoondi, Chennai – open in Google Maps">${fa('fa-solid fa-location-dot')} Factory: Gummidipoondi, Chennai</a></span></p>
       <ul class="site-topbar-links">
         <li><a href="${telHref}" data-track="phone_click" data-track-label="topbar">${fa('fa-solid fa-phone')} ${esc(site.phone.display)}</a></li>
         <li><a href="${mailHref}" data-track="email_click" data-track-label="topbar">${fa('fa-solid fa-envelope')} ${esc(site.email.address)}</a></li>
@@ -338,7 +338,7 @@ function footer() {
                 <li><span>Sales:</span><a href="${telHref}" data-track="phone_click" data-track-label="footer">${esc(site.phone.display)}</a></li>
                 <li><span>Office:</span><a href="tel:${site.phones[1].href}" data-track="phone_click" data-track-label="footer">${esc(site.phones[1].display)}</a></li>
                 <li><span>E-mail:</span><a href="${mailHref}" data-track="email_click" data-track-label="footer">${esc(site.email.address)}</a></li>
-                <li><span>Factory:</span>${esc(a.street)}, ${esc(a.city)} – ${esc(a.postalCode)}, ${esc(a.state)}</li>
+                <li><span>Factory:</span><a class="footer-map-link" href="${site.mapUrl}" target="_blank" rel="noopener" data-track="map_click" data-track-label="footer" title="Open in Google Maps">${esc(a.street)}, ${esc(a.city)} – ${esc(a.postalCode)}, ${esc(a.state)}</a></li>
               </ul>
             </div>
           </div>

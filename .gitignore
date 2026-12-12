@@ -16,8 +16,10 @@
 # Internal client notes - never publish
 /docs/*
 !/docs/DESIGN_SYSTEM.md
+!/docs/EMAIL_SETUP.md
 
 # Local / secrets / system
+eg-mail-config.php
 /.claude/
 .env*
 node_modules/
